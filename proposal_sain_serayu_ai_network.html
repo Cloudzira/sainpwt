@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="id" style="scroll-behavior:smooth">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Proposal Pendirian & Brand Guide — Serayu AI Network (SAIN)</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<script>
+tailwind.config={theme:{extend:{fontFamily:{sans:['"IBM Plex Sans"','system-ui','sans-serif'],body:['"IBM Plex Sans"','system-ui','sans-serif'],display:['"Space Grotesk"','system-ui','sans-serif'],mono:['"JetBrains Mono"','monospace']},colors:{obs:'#070B14',navy:'#0B132B',indigo2:'#1E3A8A',cyan2:'#38BDF8',gold:'#D4AF37'}}}}
+</script>
+<style>
+:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:6rem}
+body{background:#070B14;color:#F8FAFC;overflow-x:hidden;background-image:radial-gradient(rgba(212,175,55,.12) 1px,transparent 1px);background-size:32px 32px}
+.gp{background:linear-gradient(145deg,rgba(11,19,43,.8),rgba(15,23,42,.6));border:1px solid rgba(212,175,55,.22);box-shadow:0 20px 50px -18px rgba(0,0,0,.65)}
+.hv{transition:.3s cubic-bezier(.22,1,.36,1)}.hv:hover{transform:translateY(-3px);border-color:rgba(212,175,55,.6)}
+.gl{background:linear-gradient(135deg,#FDE68A,#D4AF37 55%,#F59E0B);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.bg1{background:linear-gradient(135deg,#D4AF37,#B48A1E);color:#070B14;transition:.25s}.bg1:hover{filter:brightness(1.15)}
+.lbl{font:500 11px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase}
+.tab{padding:.4rem .75rem;border-radius:.5rem;font-size:.75rem;font-weight:600;color:#cbd5e1}.tab.on{background:#D4AF37;color:#070B14}
+#toast{transform:translateY(6rem);opacity:0;transition:.3s}#toast.show{transform:none;opacity:1}
+@media print{.np{display:none!important}.gp{break-inside:avoid;box-shadow:none}body{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+body{font-family:'IBM Plex Sans',system-ui,sans-serif;line-height:1.65;font-feature-settings:'ss01','tnum'}
+h1,h2,h3,.fd{font-family:'Space Grotesk',system-ui,sans-serif;letter-spacing:-.025em;font-weight:700}
+h1{line-height:1.08}.lbl{font-family:'JetBrains Mono',monospace}
+body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;background-image:linear-gradient(rgba(56,189,248,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(56,189,248,.045) 1px,transparent 1px);background-size:56px 56px;animation:grid 18s linear infinite;-webkit-mask-image:radial-gradient(ellipse at 50% 30%,#000 25%,transparent 80%);mask-image:radial-gradient(ellipse at 50% 30%,#000 25%,transparent 80%)}
+body::after{content:'';position:fixed;inset:0;z-index:60;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(56,189,248,.03) 0 1px,transparent 1px 3px)}
+.scan{position:fixed;left:0;right:0;top:-140px;height:140px;z-index:59;pointer-events:none;background:linear-gradient(transparent,rgba(56,189,248,.07),transparent);animation:scan 8s linear infinite}
+header,section,footer{position:relative;z-index:1}header{z-index:40}
+.gp{position:relative}
+.gp[class*="rounded-3xl"]::before,.gp[class*="rounded-3xl"]::after{content:'';position:absolute;width:16px;height:16px;pointer-events:none;transition:.3s}
+.gp[class*="rounded-3xl"]::before{top:10px;left:10px;border-top:2px solid #38BDF8;border-left:2px solid #38BDF8}
+.gp[class*="rounded-3xl"]::after{bottom:10px;right:10px;border-bottom:2px solid #D4AF37;border-right:2px solid #D4AF37}
+.gp[class*="rounded-3xl"]:hover::before,.gp[class*="rounded-3xl"]:hover::after{width:26px;height:26px}
+.gl{filter:drop-shadow(0 0 14px rgba(212,175,55,.35))}
+.bg1{animation:pg 3s ease-in-out infinite}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 40s linear infinite}.spin.rev{animation-duration:28s;animation-direction:reverse}.spin.fast{animation-duration:16s}
+.sweep{background:conic-gradient(from 0deg,rgba(56,189,248,.34),rgba(56,189,248,0) 28%);-webkit-mask-image:radial-gradient(circle,transparent 38%,#000 40%);mask-image:radial-gradient(circle,transparent 38%,#000 40%);animation:spin 5s linear infinite}
+.blink{animation:bl 1.1s steps(2) infinite}.cur::after{content:'_';margin-left:2px;animation:bl 1s steps(2) infinite}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .7s,transform .7s cubic-bezier(.22,1,.36,1)}.rv.in{opacity:1;transform:none}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes grid{to{background-position:0 56px,56px 0}}@keyframes scan{to{transform:translateY(calc(100vh + 280px))}}
+@keyframes bl{50%{opacity:0}}@keyframes pg{50%{box-shadow:0 0 26px rgba(212,175,55,.4)}}
+@media(prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media print{.rv{opacity:1;transform:none}.scan,body::before,body::after{display:none}}
+
+#splash{position:fixed;inset:0;z-index:100;background:radial-gradient(ellipse at 50% 40%,#0B132B,#070B14 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.4rem;padding:1.5rem;transition:opacity .7s,visibility .7s;animation:spOut .7s 6s forwards}
+#splash.out{opacity:0;visibility:hidden}
+@keyframes spOut{to{opacity:0;visibility:hidden}}
+#splash .bar{width:min(320px,70vw);height:3px;background:rgba(56,189,248,.18);overflow:hidden;border-radius:9px}
+#splash .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#38BDF8,#D4AF37);box-shadow:0 0 12px #38BDF8}
+#splash .log{width:min(340px,80vw);min-height:5.6rem;font:400 11px/1.7 'JetBrains Mono',monospace;color:#7dd3fc}
+#splash .log b{color:#D4AF37;font-weight:500}
+@media print{#splash{display:none}}
+</style>
+</head>
+<body class="font-sans antialiased">
+<div id="splash" onclick="endSplash()">
+ <div class="relative w-52 h-52">
+  <svg viewBox="0 0 240 240" class="absolute inset-0 w-full h-full" fill="none"><circle cx="120" cy="120" r="115" stroke="#38BDF8" stroke-opacity=".5" stroke-width="7" stroke-dasharray="1 9.05" class="spin"/><circle cx="120" cy="120" r="104" stroke="#D4AF37" stroke-opacity=".6" stroke-dasharray="46 12 6 12" class="spin rev"/><circle cx="120" cy="120" r="90" stroke="#38BDF8" stroke-opacity=".3"/></svg>
+  <div class="sweep absolute inset-3 rounded-full"></div><div id="sp-logo" class="absolute inset-[3.2rem]"></div>
+ </div>
+ <div class="text-center"><div class="fd text-3xl">S<span class="text-gold">AI</span>N</div><div class="lbl text-cyan2 mt-1" style="letter-spacing:.24em">Serayu AI Network</div></div>
+ <div class="bar"><i id="sp-bar"></i></div>
+ <div class="log" id="sp-log"></div>
+ <div class="lbl text-[10px] text-slate-500"><span id="sp-pct">0</span>% • klik untuk lewati</div>
+</div>
+<div class="scan"></div>
+<div id="toast" class="fixed bottom-6 right-6 z-50 pointer-events-none np"><div class="gp px-5 py-3 rounded-2xl text-sm font-medium" id="toast-msg"></div></div>
+
+<header class="sticky top-0 z-40 border-b border-gold/20 bg-obs/90 backdrop-blur-xl np" style="padding-top:env(safe-area-inset-top,0px)">
+ <div class="hidden sm:block border-b border-cyan2/15 bg-navy/60"><div class="max-w-7xl mx-auto px-4 sm:px-6 h-7 flex items-center justify-between lbl text-[10px] text-cyan2/80"><span><i class="inline-block w-1.5 h-1.5 rounded-full bg-emerald-400 mr-2 blink"></i>SAIN//NET ONLINE</span><span class="hidden md:inline text-slate-400">NODES 5/5 • BARLINGMASCAKEB • 7.43°S 109.24°E</span><span id="clk">--:--:-- WIB</span></div></div>
+ <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+  <a href="#top" class="flex items-center gap-3"><span id="hdr-logo" class="w-10 h-10 rounded-xl bg-navy border border-gold/40 p-1.5 block"></span>
+   <span><b class="text-xl fd">SAIN</b> <span class="lbl ml-1 px-2 py-0.5 rounded-full bg-gold/15 text-gold border border-gold/30">Usulan</span><span class="block text-[11px] text-slate-400 leading-tight">Serayu AI Network</span></span></a>
+  <nav class="hidden lg:flex gap-6 text-sm text-slate-300">
+   <a class="hover:text-gold" href="#urgensi">Urgensi</a><a class="hover:text-gold" href="#nama">Penamaan</a><a class="hover:text-gold" href="#program">Program & Tata Kelola</a><a class="hover:text-gold" href="#identitas">Identitas Visual</a><a class="hover:text-gold" href="#peta-jalan">Peta Jalan</a></nav>
+  <a href="#pengesahan" class="bg1 px-4 py-2 rounded-xl text-sm font-bold">Berikan Dukungan</a>
+ </div>
+</header>
+
+<section id="top" class="pt-16 pb-16 lg:pt-24">
+ <div class="max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-12 items-center">
+  <div class="lg:col-span-7 space-y-6">
+   <span class="lbl inline-block px-4 py-1.5 rounded-full gp text-gold">Proposal Pendirian • Barlingmascakeb <span class="cur"></span></span>
+   <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight leading-[1.12]">Jaringan Ekosistem AI untuk <span class="gl">Banyumas Raya</span>, dari Hulu hingga Hilir Serayu.</h1>
+   <p class="font-body text-lg text-slate-300 leading-relaxed max-w-2xl"><strong class="text-white">Serayu AI Network (SAIN)</strong> diusulkan sebagai jaringan komunitas yang menghubungkan pegiat, kreator, pendidik, pengembang, dan pelaku usaha di Banjarnegara, Purbalingga, Banyumas, Cilacap, dan Kebumen: terbuka, kredibel, dan berakar pada karakter lokal.</p>
+   <div class="flex flex-wrap gap-3 np"><a href="#nama" class="bg1 px-6 py-3 rounded-2xl font-bold text-sm">Mengapa SAIN</a><a href="#pengesahan" class="gp px-6 py-3 rounded-2xl font-semibold text-sm hover:border-cyan2/60">Lembar Pengesahan</a></div>
+  </div>
+  <div class="lg:col-span-5"><div class="gp rounded-3xl p-8 text-center">
+   <div class="lbl text-slate-400 pb-4 border-b border-slate-800">Usulan Nama Resmi</div>
+   <div class="relative w-64 h-64 mx-auto my-6">
+ <svg viewBox="0 0 240 240" class="absolute inset-0 w-full h-full" fill="none"><circle cx="120" cy="120" r="115" stroke="#38BDF8" stroke-opacity=".5" stroke-width="7" stroke-dasharray="1 9.05" class="spin"/><circle cx="120" cy="120" r="104" stroke="#D4AF37" stroke-opacity=".6" stroke-dasharray="46 12 6 12" class="spin rev"/><circle cx="120" cy="120" r="92" stroke="#38BDF8" stroke-opacity=".3"/><circle cx="120" cy="120" r="84" stroke="#38BDF8" stroke-opacity=".5" stroke-dasharray="3 5" class="spin fast"/><path d="M4 120h14M222 120h14M120 4v14M120 222v14" stroke="#D4AF37" stroke-width="2"/></svg>
+ <div class="sweep absolute inset-3 rounded-full"></div>
+ <div id="hero-logo" class="absolute inset-[3.6rem]"></div>
+ <span class="lbl absolute -top-1 left-0 text-[9px] text-cyan2/80">SYS.ONLINE</span><span class="lbl absolute -top-1 right-0 text-[9px] text-gold/80">ID:SAIN-01</span><span class="lbl absolute -bottom-1 left-0 text-[9px] text-gold/80">LINK 5/5</span><span class="lbl absolute -bottom-1 right-0 text-[9px] text-cyan2/80">STABLE</span>
+</div>
+   <h2 class="fd text-4xl font-bold">S<span class="text-gold">AI</span>N</h2>
+   <p class="lbl text-cyan2 mt-1">Serayu AI Network</p>
+   <p class="text-sm text-gold italic mt-3">“Menghubungkan Talenta, Mengalirkan Inovasi.”</p>
+   <div id="regions" class="grid grid-cols-5 gap-1.5 mt-6 pt-5 border-t border-slate-800"></div>
+  </div></div>
+ </div>
+ <div id="stats" class="max-w-7xl mx-auto px-4 sm:px-6 grid md:grid-cols-3 gap-5 mt-14"></div>
+</section>
+
+<section id="urgensi" class="py-20 border-t border-slate-800/80">
+ <div class="max-w-7xl mx-auto px-4 sm:px-6">
+  <div class="max-w-3xl mb-12"><span class="lbl text-cyan2">01 // Urgensi & Latar Belakang</span>
+   <h2 class="text-3xl sm:text-4xl font-extrabold mt-2">Potensi Besar yang Belum Terhubung</h2>
+   <p class="font-body text-slate-300 mt-4 leading-relaxed">Minat terhadap AI di Banyumas Raya sudah tumbuh, tetapi tersebar di ruang-ruang terpisah. Tanpa wadah bersama, pengetahuan sulit berakumulasi dan wilayah ini belum terwakili dalam jejaring komunitas AI nasional.</p></div>
+  <div id="urgency" class="grid lg:grid-cols-3 gap-6"></div>
+ </div>
+</section>
+
+<section id="nama" class="py-20 border-t border-slate-800/80 bg-navy/30">
+ <div class="max-w-7xl mx-auto px-4 sm:px-6">
+  <div class="max-w-3xl mb-12"><span class="lbl text-gold">02 // Dasar Penamaan</span>
+   <h2 class="text-3xl sm:text-4xl font-extrabold mt-2">Mengapa <span class="gl">Serayu AI Network</span>?</h2>
+   <p class="font-body text-slate-300 mt-4 leading-relaxed">Nama lengkap menjelaskan jati diri, sedangkan singkatan <strong class="text-white">SAIN</strong> memudahkan penggunaan sehari-hari pada logo, domain, dan media sosial. Kata “Network” menegaskan bahwa SAIN adalah jaringan simpul setara antarkabupaten, bukan komunitas satu kota.</p></div>
+  <div id="pillars" class="grid md:grid-cols-2 gap-6 mb-12"></div>
+  <div class="gp rounded-3xl p-7 border-gold/40">
+   <span class="lbl text-cyan2">Copywriting Kit</span><h3 class="text-xl font-bold mt-1 mb-5">Narasi Resmi Siap Pakai</h3>
+   <div id="copy-kit" class="grid md:grid-cols-3 gap-5"></div>
+  </div>
+ </div>
+</section>
+
+<section id="program" class="py-20 border-t border-slate-800/80">
+ <div class="max-w-7xl mx-auto px-4 sm:px-6">
+  <div class="max-w-3xl mb-12"><span class="lbl text-cyan2">03 // Program & Tata Kelola</span>
+   <h2 class="text-3xl sm:text-4xl font-extrabold mt-2">Kerangka Kerja yang Ringan, Jelas, dan Dapat Dipertanggungjawabkan</h2></div>
+  <div id="programs" class="grid md:grid-cols-2 lg:grid-cols-4 gap-5 mb-10"></div>
+  <div class="grid lg:grid-cols-2 gap-6">
+   <div class="gp rounded-3xl p-7"><span class="lbl text-gold">Struktur Organisasi</span><h3 class="text-xl font-bold mt-1 mb-4">Jaringan Simpul Setara</h3><div id="org" class="space-y-3"></div></div>
+   <div class="gp rounded-3xl p-7"><span class="lbl text-gold">Keanggotaan & Etika</span><h3 class="text-xl font-bold mt-1 mb-4">Prinsip Dasar SAIN</h3><div id="rules" class="space-y-3"></div></div>
+  </div>
+ </div>
+</section>
+
+<section id="identitas" class="py-20 border-t border-slate-800/80 bg-navy/30">
+ <div class="max-w-7xl mx-auto px-4 sm:px-6">
+  <div class="max-w-3xl mb-12"><span class="lbl text-cyan2">04 // Brand & Logo Guide</span>
+   <h2 class="text-3xl sm:text-4xl font-extrabold mt-2">Identitas Visual <span class="gl">SAIN</span></h2>
+   <p class="font-body text-slate-300 mt-4 leading-relaxed">Simbol memadukan Gunung Slamet sebagai huruf “A”, simpul heksagonal sebagai inti kecerdasan buatan, dan satu aliran sungai yang mengalir di bawahnya. Aliran digambar sebagai pita meruncing: sapuan emas berekor melengkung ke atas, ditopang dua pita biru yang membentuk cekungan.</p></div>
+  <div class="grid lg:grid-cols-12 gap-7 mb-12">
+   <div class="lg:col-span-7 gp rounded-3xl p-6 sm:p-8">
+    <div class="flex flex-wrap items-center justify-between gap-3 mb-5"><span class="lbl text-slate-300">Master Logo Lockup</span>
+     <div id="tabs" class="flex flex-wrap gap-1 rounded-xl bg-obs p-1 border border-slate-800 np"></div></div>
+    <div id="canvas" class="rounded-2xl p-10 sm:p-12 flex flex-col sm:flex-row items-center justify-center gap-7 border border-slate-800 transition-colors">
+     <div id="main-logo" class="w-32 h-32 sm:w-36 sm:h-36 shrink-0"></div>
+     <div class="text-center sm:text-left"><div id="wm" class="fd text-5xl sm:text-6xl font-extrabold tracking-tight"></div><div id="wm-sub" class="lbl mt-2" style="letter-spacing:.24em">Serayu AI Network</div></div>
+    </div>
+    <div class="flex flex-wrap gap-3 mt-5 pt-5 border-t border-slate-800 np">
+     <button onclick="copySvg()" class="gp px-4 py-2.5 rounded-xl text-xs font-semibold hover:border-cyan2/60 inline-flex items-center gap-2"><i data-lucide="code-2" class="w-4 h-4"></i>Salin Kode SVG (varian aktif)</button>
+    </div>
+   </div>
+   <div class="lg:col-span-5 gp rounded-3xl p-6 sm:p-8"><span class="lbl text-gold">Anatomi Simbol</span><h3 class="text-xl font-bold mt-1 mb-5">Tiga Lapisan Makna</h3><div id="anatomy" class="space-y-5"></div></div>
+  </div>
+  <h3 class="text-xl font-bold mb-1">Sistem Warna</h3><p class="text-xs text-slate-400 mb-4">Klik kartu untuk menyalin kode HEX.</p>
+  <div id="colors" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 mb-12"></div>
+  <div class="grid lg:grid-cols-2 gap-6">
+   <div class="gp rounded-3xl p-7 space-y-4"><span class="lbl text-cyan2">Tipografi</span>
+    <div class="p-4 rounded-2xl bg-obs/80 border border-slate-800"><div class="flex justify-between text-xs text-slate-400 mb-2"><span>Judul & Wordmark</span><span class="font-mono text-gold">Space Grotesk • Bold</span></div><p class="text-2xl font-bold">Serayu AI Network</p></div>
+    <div class="p-4 rounded-2xl bg-obs/80 border border-slate-800"><div class="flex justify-between text-xs text-slate-400 mb-2"><span>Teks Isi</span><span class="font-mono text-gold">IBM Plex Sans • Regular / Medium</span></div><p class="font-body text-sm text-slate-200">Belajar bersama, berkarya nyata. Teks isi memakai Plex Sans yang netral dan nyaman dibaca panjang.</p></div>
+    <div class="p-4 rounded-2xl bg-obs/80 border border-slate-800"><div class="flex justify-between text-xs text-slate-400 mb-2"><span>Label & Metadata</span><span class="font-mono text-cyan2">JetBrains Mono</span></div><p class="text-sm font-mono text-slate-200">sain.connect(“Barlingmascakeb”)</p></div></div>
+   <div class="gp rounded-3xl p-7"><span class="lbl text-gold">Aturan Penggunaan</span>
+    <div class="grid sm:grid-cols-2 gap-4 text-xs mt-4">
+     <div class="p-4 rounded-2xl bg-emerald-950/30 border border-emerald-500/30"><b class="text-emerald-300">WAJIB</b><ul class="mt-2 space-y-1.5 text-slate-300"><li>• Ruang aman minimal 25% tinggi ikon di semua sisi.</li><li>• Ukuran minimum 28 px (digital) dan 2 cm (cetak).</li><li>• Pilih varian warna sesuai kontras latar.</li></ul></div>
+     <div class="p-4 rounded-2xl bg-rose-950/30 border border-rose-500/30"><b class="text-rose-300">DILARANG</b><ul class="mt-2 space-y-1.5 text-slate-300"><li>• Meregangkan, memutar, atau memiringkan logo.</li><li>• Mengganti warna di luar palet resmi.</li><li>• Menambah bayangan berat atau garis tepi baru.</li></ul></div>
+    </div></div>
+  </div>
+ </div>
+</section>
+
+<section id="peta-jalan" class="py-20 border-t border-slate-800/80">
+ <div class="max-w-7xl mx-auto px-4 sm:px-6">
+  <div class="max-w-3xl mb-12"><span class="lbl text-gold">05 // Peta Jalan</span>
+   <h2 class="text-3xl sm:text-4xl font-extrabold mt-2">90 Hari Pertama SAIN</h2>
+   <p class="font-body text-slate-300 mt-4 leading-relaxed">Tiga tahap dengan keluaran yang dapat diukur, agar kemajuan mudah dilaporkan kepada anggota dan calon mitra.</p></div>
+  <div id="roadmap" class="grid md:grid-cols-3 gap-6 mb-8"></div>
+  <div class="gp rounded-3xl p-7"><span class="lbl text-cyan2">Indikator Keberhasilan (Target Hari ke-90)</span><div id="kpi" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-5"></div>
+   <p class="text-xs text-slate-400 mt-5">Target bersifat usulan dan dapat disesuaikan melalui musyawarah Dewan Pendiri.</p></div>
+ </div>
+</section>
+
+<section id="pengesahan" class="py-20 border-t border-gold/30 bg-navy/40">
+ <div class="max-w-7xl mx-auto px-4 sm:px-6">
+  <div class="text-center max-w-3xl mx-auto mb-12"><span class="lbl px-3.5 py-1 rounded-full bg-gold/15 text-gold border border-gold/30">06 // Lembar Pengesahan</span>
+   <h2 class="text-3xl sm:text-4xl font-extrabold mt-4">Sahkan <span class="gl">SAIN</span> dan Catat Nama Anda sebagai Anggota Pendiri</h2>
+   <p class="font-body text-slate-300 mt-3">Dukungan Anda mengesahkan nama dan identitas visual Serayu AI Network.</p></div>
+  <div class="grid lg:grid-cols-12 gap-7 items-start">
+   <form id="f" onsubmit="submitEndorse(event)" class="lg:col-span-5 gp rounded-3xl p-7 space-y-4 np">
+    <h3 class="text-lg font-bold">Formulir Dukungan</h3>
+    <label class="block text-xs font-semibold text-slate-300">Nama Lengkap / Panggilan *<input id="fm-name" required class="mt-1.5 w-full px-4 py-3 rounded-xl bg-obs border border-slate-700 focus:border-gold outline-none text-sm text-white font-normal" /></label>
+    <label class="block text-xs font-semibold text-slate-300">Domisili *<select id="fm-region" class="mt-1.5 w-full px-4 py-3 rounded-xl bg-obs border border-slate-700 focus:border-gold outline-none text-sm text-white font-normal"></select></label>
+    <label class="block text-xs font-semibold text-slate-300">Bidang Minat *<select id="fm-interest" class="mt-1.5 w-full px-4 py-3 rounded-xl bg-obs border border-slate-700 focus:border-gold outline-none text-sm text-white font-normal"></select></label>
+    <label class="block text-xs font-semibold text-slate-300">Pernyataan Dukungan *<textarea id="fm-statement" rows="3" required class="mt-1.5 w-full px-4 py-3 rounded-xl bg-obs border border-slate-700 focus:border-gold outline-none text-sm text-white font-normal">Saya mendukung pendirian Serayu AI Network (SAIN) beserta panduan identitas visualnya, dan siap berkontribusi.</textarea></label>
+    <button class="bg1 w-full py-3.5 rounded-2xl font-bold text-sm">Sahkan & Gabung</button>
+   </form>
+   <div class="lg:col-span-7 gp rounded-3xl p-7">
+    <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-800"><div><h3 class="text-lg font-bold">Daftar Dukungan Anggota Pendiri</h3><p class="text-xs text-slate-400 mt-1">Tersimpan di peramban ini saja. Salin Berita Acara untuk mengumpulkannya di grup.</p></div>
+     <span class="lbl px-3 py-1.5 rounded-xl bg-gold/15 border border-gold/30 text-gold">Total: <b id="cnt">0</b></span></div>
+    <div id="wall" class="space-y-3 mt-5 max-h-[26rem] overflow-y-auto"></div>
+    <div class="mt-5 pt-4 border-t border-slate-800 np"><button onclick="copyMinutes()" class="bg1 px-5 py-3 rounded-xl text-xs font-bold inline-flex items-center gap-2"><i data-lucide="share-2" class="w-4 h-4"></i>Salin Berita Acara (Format WhatsApp)</button></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer class="py-10 border-t border-slate-800/80 text-center text-xs text-slate-400"><p class="font-bold text-slate-200">SERAYU AI NETWORK (SAIN) — Jaringan Pegiat & Inovator AI Banyumas Raya</p><p class="font-mono text-[11px] text-slate-500 mt-1">Banjarnegara • Purbalingga • Banyumas • Cilacap • Kebumen</p></footer>
+
+<script>
+const $=id=>document.getElementById(id);
+const REG=['Banjarnegara','Purbalingga','Banyumas','Cilacap','Kebumen'];
+const INT=['LLM, Prompting & Produktivitas','Vibe Coding & Pengembangan Aplikasi AI','AI Kreatif (Gambar, Video & Audio)','Otomasi Bisnis & Solusi UMKM','Riset, Data Science & Edukasi'];
+
+/* ---------- Logo (satu definisi, banyak varian) ---------- */
+const TH={
+ dark:{bg:'#070B14',m:'#2D4FB3',g:'#D4AF37',h:'#38BDF8',hf:'#0B132B',c:'#FDE68A',d:'#D4AF37',l:'#38BDF8',a:'#38BDF8',b:'#D4AF37',t:'#FFFFFF',ac:'#D4AF37',s:'#38BDF8',n:'Utama (Gelap)'},
+ light:{bg:'#F8FAFC',m:'#0B132B',g:'#D4AF37',h:'#D4AF37',hf:'#0B132B',c:'#D4AF37',d:'#D4AF37',l:'#0B132B',a:'#1E3A8A',b:'#D4AF37',t:'#0B132B',ac:'#B48A1E',s:'#1E3A8A',n:'Utama (Terang)'},
+ bw:{bg:'#FFFFFF',m:'#000',g:'#000',h:'#000',hf:'#FFF',c:'#000',d:'#000',l:'#000',a:'#000',b:'#000',t:'#000',ac:'#000',s:'#171717',n:'Hitam (Cetak)'},
+ inv:{bg:'#000000',m:'#FFF',g:'#FFF',h:'#FFF',hf:'#000',c:'#FFF',d:'#FFF',l:'#FFF',a:'#FFF',b:'#FFF',t:'#FFF',ac:'#FFF',s:'#E5E5E5',n:'Putih (Invers)'}
+};
+function logo(k){const t=TH[k];
+ return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" class="w-full h-full">
+<path d="M60 12L18 70H32L60 31.5L88 70H102L60 12Z" fill="${t.m}"/>
+<path d="M60 12L46 31.5L60 22L74 31.5L60 12Z" fill="${t.g}"/>
+<polygon points="60,46 68,50.5 68,59.5 60,64 52,59.5 52,50.5" stroke="${t.h}" stroke-width="2.2" fill="${t.hf}"/>
+<circle cx="60" cy="55" r="2.2" fill="${t.c}"/>
+<path d="M60 46V41.5M52 59.5L47.5 62.5M68 59.5L72.5 62.5" stroke="${t.l}" stroke-width="2" stroke-linecap="round"/>
+<circle cx="60" cy="39" r="2.5" fill="${t.d}"/><circle cx="45" cy="64" r="2.5" fill="${t.d}"/><circle cx="75" cy="64" r="2.5" fill="${t.d}"/>
+<path d="M10.8 87.0L15.2 85.4L20.8 84.4L26.2 84.4L31.0 85.2L36.8 87.2L40.8 89.2L53.2 97.4L59.2 100.6L63.4 102.2L66.6 103.0L71.4 103.6L74.2 103.6L78.0 103.2L82.2 102.2L84.4 101.4L89.6 98.6L92.6 96.2L95.2 93.4L98.4 88.4L100.0 84.4L99.8 84.2L97.4 85.8L96.2 87.0L93.4 90.8L90.0 94.2L87.6 96.0L82.0 98.8L78.2 99.8L75.0 100.2L71.8 100.2L68.6 99.8L66.0 99.2L61.6 97.6L57.4 95.4L55.0 93.8L54.2 93.6L47.2 88.8L41.8 85.6L38.4 84.0L33.8 82.4L29.4 81.6L22.6 81.6L21.4 82.0L20.2 82.0L16.8 83.0L12.4 85.6Z" fill="${t.a}"/><path d="M8.4 91.4L15.4 89.6L22.4 89.4L27.8 90.4L32.4 92.0L38.4 95.2L45.6 100.6L50.4 103.8L54.8 106.0L59.2 107.4L59.6 107.8L59.0 108.4L58.4 108.0L57.2 108.0L53.6 107.2L50.8 106.2L45.4 103.4L38.0 98.2L33.6 95.6L29.0 93.6L26.6 93.0L27.6 94.6L31.2 98.8L35.0 102.2L39.2 105.2L43.6 107.6L47.4 109.2L54.6 111.0L55.6 110.8L56.2 111.2L57.4 111.0L58.0 111.4L59.8 111.2L64.6 111.4L65.2 111.0L66.6 111.2L72.6 110.0L77.2 108.4L81.4 106.4L84.8 104.2L79.2 105.8L73.4 106.4L67.6 106.0L63.2 105.0L58.8 103.4L54.0 101.0L50.6 99.0L41.8 93.0L35.8 89.8L32.0 88.4L27.8 87.4L20.6 87.2L17.0 87.8L12.0 89.4Z" fill="${t.m}"/>
+<path d="M111.8 85.0L111.4 83.6L109.4 80.8L106.2 77.8L102.6 75.8L100.8 75.2L96.0 74.6L94.2 74.6L92.4 75.0L90.6 75.8L89.2 76.0L87.6 76.8L84.2 79.6L77.8 86.0L73.6 88.4L68.8 89.6L65.0 89.6L59.8 88.6L53.6 86.4L42.6 81.6L35.0 79.8L29.0 79.6L23.8 80.4L21.6 81.2L24.4 80.8L28.0 80.8L29.6 81.2L31.0 81.2L32.0 81.6L33.2 81.6L36.0 82.4L43.4 85.8L54.6 93.2L55.2 93.2L56.4 91.8L57.0 91.8L59.4 93.4L63.6 95.4L67.2 96.6L68.4 96.6L70.0 97.2L71.0 97.0L71.6 97.4L75.2 97.4L75.8 97.0L76.2 97.2L77.8 97.0L82.8 95.0L85.6 93.0L88.4 90.2L92.4 85.2L95.4 83.0L99.2 81.4L103.4 81.2L105.4 81.6L108.2 82.6L111.4 85.0Z" fill="${t.b}"/></svg>`}
+
+/* ---------- Konten ---------- */
+const STATS=[['map-pin','5 Kabupaten Terhubung','Jaringan simpul setara lintas Barlingmascakeb.'],['cpu','Praktis & Kolaboratif','Eksperimen langsung, vibe coding, otomasi, dan solusi untuk daerah.'],['award','Identitas Lokal, Standar Nasional','Tata kelola modern yang siap bermitra dengan kampus, pemerintah, dan industri.']];
+const URG=[['alert-circle','rose','Tantangan','Talenta Tersebar','Pegiat, mahasiswa, kreator, dan praktisi belajar sendiri-sendiri. Belum ada entitas kolektif yang mewakili Banyumas Raya dalam komunitas AI nasional.','Dampak: belajar lambat, kolaborasi lintas disiplin minim.'],['lightbulb','cyan2','Peluang','Momentum Adopsi AI','AI kini dapat diakses siapa pun. Wilayah dengan komunitas pembelajar yang solid akan lebih cepat tumbuh secara ekonomi dan talenta. Basis kampus dan kreator digital Banyumas Raya sudah kuat.','Peluang: ekosistem belajar lintas kabupaten.'],['sparkles','gold','Solusi','Satu Jaringan, Banyak Simpul','SAIN menjadi ruang belajar terbuka bagi pemula, laboratorium bagi pegiat, dan mitra tepercaya bagi kampus, sekolah, serta pelaku UMKM.','Hasil: pembelajaran berkelanjutan dan karya nyata.']];
+const COL={rose:['#fb7185','text-rose-400'],cyan2:['#38BDF8','text-cyan2'],gold:['#D4AF37','text-gold']};
+const PIL=[['compass','Inklusif','Pemersatu Lima Kabupaten','Satu lanskap budaya, bahasa Ngapak, dan aliran Sungai Serayu menautkan Banjarnegara hingga Cilacap dan Kebumen. Kata “Network” memastikan setiap kabupaten menjadi simpul, bukan tamu.'],['waves','Filosofi','Serayu, Sira Rahayu, dan Aliran Data','Nama Serayu kerap dikaitkan dengan doa “Sira Rahayu” (semoga selamat dan sejahtera). Aliran sungai menjadi metafora tepat untuk pertukaran ilmu yang tak berhenti.'],['globe','Brand Equity','Ringkas, Mudah Diingat, Siap Nasional','“SAIN” hanya empat huruf, mudah dilafalkan, dan kuat sebagai logo serta domain. Nama panjangnya memberi wibawa saat berhadapan dengan mitra.'],['message-square-heart','Kultur','Profesional di Luar, Cablaka di Dalam','Karakter Banyumas, yaitu jujur, lugas, dan egaliter, menjadi budaya kerja. Pemula nyaman bertanya, praktisi senior leluasa berdiskusi mendalam.']];
+const COPY=[['Tagline Utama','“Serayu AI Network (SAIN): Menghubungkan Talenta, Mengalirkan Inovasi.”'],['Bio Media Sosial','Jaringan kolaborasi pegiat, kreator, dan pembelajar kecerdasan buatan di Banjarnegara, Purbalingga, Banyumas, Cilacap, dan Kebumen. Belajar bareng, berkarya nyata.'],['Header Proposal Kemitraan','Serayu AI Network (SAIN) adalah inisiatif ekosistem terbuka yang mengakselerasi literasi, eksperimen, dan adopsi solusi AI berdampak bagi talenta dan UMKM Banyumas Raya.']];
+const PRG=[['graduation-cap','Literasi','Kelas dan sesi dasar AI untuk pelajar, guru, dan masyarakat umum.'],['flask-conical','Lab Eksperimen','Ngulik prompt engineering, vibe coding, dan otomasi bersama.'],['store','Solusi UMKM','Pendampingan adopsi AI sederhana bagi usaha lokal.'],['handshake','Kemitraan','Kolaborasi dengan kampus, pemerintah daerah, dan industri.']];
+const ORG=[['Dewan Pendiri','Menetapkan arah, nilai, dan pengesahan keputusan strategis.'],['Koordinator Simpul (5)','Satu koordinator per kabupaten untuk kegiatan lokal.'],['Bidang Kerja','Program, Kemitraan, Komunikasi & Brand, serta Operasional.'],['Forum Anggota','Musyawarah terbuka secara berkala untuk evaluasi dan usulan.']];
+const RUL=[['Terbuka & setara','Keanggotaan terbuka bagi semua latar belakang tanpa sekat kabupaten atau profesi.'],['Etika penggunaan AI','Menjunjung kejujuran, hak cipta, pelindungan data pribadi, dan anti-penipuan.'],['Netral & nirlaba','Tidak berafiliasi politik praktis. Kegiatan bersifat nirlaba, dengan rencana penguatan legalitas setelah jaringan stabil.'],['Transparansi','Ringkasan kegiatan dan keputusan utama dibagikan kepada seluruh anggota.']];
+const ANA=[['01','Puncak Gunung Slamet = Huruf “A”','Siluet simetris pada sumbu tengah, mewakili Artificial sekaligus pelindung wilayah Barlingmascakeb.'],['02','Simpul Heksagonal','Inti kecerdasan buatan dengan tiga simpul turunan, melambangkan jejaring antaranggota. Ada celah ruang negatif dari dinding gunung.'],['03','Aliran Serayu Tiga Pita','Sapuan emas di atas dua pita biru yang meruncing. Bentuknya padat dan mengalir, tetap terbaca pada ukuran kecil, dan ekor melengkung ke atas memberi kesan arus yang bergerak naik.']];
+const CLR=[['#0B132B','Deep Serayu Navy','Latar & wibawa'],['#38BDF8','Electric Cyan','Teknologi & aliran'],['#D4AF37','Banyumas Gold','Prestise'],['#1E3A8A','Indigo Deep','Gunung & struktur'],['#F8FAFC','Pure Ivory','Tipografi & mode terang']];
+const RDM=[['BULAN 01','flag','gold','Fondasi & Konsolidasi',['Pengesahan nama SAIN dan identitas visual.','Aktivasi kanal komunikasi dan akun media sosial resmi.','Penetapan Dewan Pendiri dan koordinator di lima simpul.']],['BULAN 02','coffee','cyan2','Ngopi & Ngulik AI',['Kopi darat perdana (luring/hybrid) tanpa sekat profesi.','Demo langsung prompt engineering, vibe coding, dan otomasi.','Survei kebutuhan belajar anggota.']],['BULAN 03','rocket','emerald','Showcase & Kolaborasi',['SAIN Show & Tell: pameran mini karya anggota.','Direktori solusi AI untuk UMKM dan pendidikan.','Penjajakan kemitraan dengan kampus dan komunitas.']]];
+const RCOL={gold:'#D4AF37',cyan2:'#38BDF8',emerald:'#34d399'};
+const KPI=[['100','Anggota terverifikasi'],['5','Simpul aktif'],['3','Sesi terbuka terlaksana'],['2','Mitra dalam penjajakan']];
+
+/* ---------- Render ---------- */
+const h=(id,s)=>$(id).innerHTML=s;
+function render(){
+ h('hdr-logo',logo('dark'));h('hero-logo',logo('dark'));
+ h('regions',REG.map(r=>`<div class="py-2 rounded-lg bg-obs/80 border border-slate-800 text-[9px] sm:text-[10px] font-semibold text-slate-300">${r}</div>`).join(''));
+ h('stats',STATS.map(s=>`<div class="gp hv rounded-2xl p-6 flex gap-4"><i data-lucide="${s[0]}" class="w-6 h-6 text-cyan2 shrink-0 mt-1"></i><div><b class="text-lg">${s[1]}</b><p class="text-xs text-slate-300 mt-2 leading-relaxed">${s[2]}</p></div></div>`).join(''));
+ h('urgency',URG.map(u=>`<div class="gp rounded-3xl p-7 flex flex-col justify-between" style="border-top:4px solid ${COL[u[1]][0]}"><div><div class="lbl ${COL[u[1]][1]} mb-3 flex items-center gap-2"><i data-lucide="${u[0]}" class="w-4 h-4"></i>${u[2]}</div><h3 class="text-xl font-bold mb-3">${u[3]}</h3><p class="font-body text-sm text-slate-300 leading-relaxed">${u[4]}</p></div><p class="mt-5 pt-4 border-t border-slate-800 text-xs font-mono text-slate-400">${u[5]}</p></div>`).join(''));
+ h('pillars',PIL.map((p,i)=>`<div class="gp hv rounded-3xl p-7"><div class="flex justify-between items-center mb-4"><i data-lucide="${p[0]}" class="w-6 h-6 text-gold"></i><span class="lbl text-slate-400">Pilar 0${i+1} // ${p[1]}</span></div><h3 class="text-lg font-bold mb-2">${p[2]}</h3><p class="font-body text-sm text-slate-300 leading-relaxed">${p[3]}</p></div>`).join(''));
+ h('copy-kit',COPY.map((c,i)=>`<div class="p-5 rounded-2xl bg-obs/85 border border-slate-800 flex flex-col justify-between gap-4"><div><span class="lbl text-gold">${c[0]}</span><p id="cp${i}" class="text-sm text-slate-200 mt-2 leading-relaxed">${c[1]}</p></div><button onclick="copyText($('cp${i}').textContent,'${c[0]} disalin')" class="self-start text-xs font-semibold text-cyan2 hover:text-gold inline-flex items-center gap-1.5 np"><i data-lucide="copy" class="w-3.5 h-3.5"></i>Salin Teks</button></div>`).join(''));
+ h('programs',PRG.map(p=>`<div class="gp hv rounded-2xl p-6"><i data-lucide="${p[0]}" class="w-6 h-6 text-cyan2 mb-3"></i><h3 class="font-bold mb-1.5">${p[1]}</h3><p class="text-xs text-slate-300 leading-relaxed">${p[2]}</p></div>`).join(''));
+ const li=a=>a.map(o=>`<div class="p-4 rounded-2xl bg-obs/80 border border-slate-800"><b class="text-sm">${o[0]}</b><p class="text-xs text-slate-300 mt-1 leading-relaxed">${o[1]}</p></div>`).join('');
+ h('org',li(ORG));h('rules',li(RUL));
+ h('anatomy',ANA.map(a=>`<div class="flex gap-4"><div class="w-10 h-10 rounded-xl bg-gold/15 border border-gold/40 flex items-center justify-center shrink-0 text-gold font-mono text-xs font-bold">${a[0]}</div><div><h4 class="font-bold text-sm">${a[1]}</h4><p class="text-xs text-slate-300 mt-1 leading-relaxed">${a[2]}</p></div></div>`).join(''));
+ h('colors',CLR.map(c=>`<button onclick="copyText('${c[0]}','${c[1]} ${c[0]} disalin')" class="text-left gp hv rounded-2xl p-3.5"><div class="h-20 rounded-xl border border-slate-700 mb-3" style="background:${c[0]}"></div><div class="font-bold text-sm">${c[1]}</div><div class="text-[11px] font-mono text-slate-400 mt-0.5">${c[0]} • ${c[2]}</div></button>`).join(''));
+ h('roadmap',RDM.map(r=>`<div class="gp hv rounded-3xl p-7" style="border-top:4px solid ${RCOL[r[2]]}"><div class="flex justify-between items-center mb-4"><span class="lbl" style="color:${RCOL[r[2]]}">${r[0]}</span><i data-lucide="${r[1]}" class="w-5 h-5" style="color:${RCOL[r[2]]}"></i></div><h3 class="text-xl font-bold mb-3">${r[3]}</h3><ul class="space-y-2.5 text-sm text-slate-300">${r[4].map(x=>`<li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 shrink-0 mt-0.5" style="color:${RCOL[r[2]]}"></i><span>${x}</span></li>`).join('')}</ul></div>`).join(''));
+ h('kpi',KPI.map(k=>`<div class="p-4 rounded-2xl bg-obs/80 border border-slate-800 text-center"><div class="text-3xl font-bold gl fd" data-n="${k[0]}">0</div><div class="text-xs text-slate-300 mt-1">${k[1]}</div></div>`).join(''));
+ h('fm-region',REG.map(r=>`<option>Kab. ${r}</option>`).join('')+'<option>Lainnya (Diaspora Banyumas Raya)</option>');
+ h('fm-interest',INT.map(r=>`<option>${r}</option>`).join(''));
+ h('tabs',Object.keys(TH).map(k=>`<button class="tab" id="tab-${k}" onclick="setTheme('${k}')">${TH[k].n}</button>`).join(''));
+ setTheme('dark');
+}
+let cur='dark';
+function setTheme(k){cur=k;const t=TH[k];
+ Object.keys(TH).forEach(x=>$('tab-'+x).classList.toggle('on',x===k));
+ $('canvas').style.background=t.bg;h('main-logo',logo(k));
+ $('wm').innerHTML=`<span style="color:${t.t}">S</span><span style="color:${t.ac}">AI</span><span style="color:${t.t}">N</span>`;
+ $('wm-sub').style.color=t.s;
+}
+
+/* ---------- Utilitas ---------- */
+let tt;function toast(m){$('toast-msg').textContent=m;$('toast').classList.add('show');clearTimeout(tt);tt=setTimeout(()=>$('toast').classList.remove('show'),2400)}
+function copyText(s,msg){
+ const fb=()=>{const a=document.createElement('textarea');a.value=s;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}a.remove();toast(msg)};
+ try{navigator.clipboard.writeText(s).then(()=>toast(msg),fb)}catch(e){fb()}}
+function copySvg(){copyText(logo(cur),'Kode SVG varian “'+TH[cur].n+'” disalin')}
+
+/* ---------- Dukungan anggota ---------- */
+const KEY='sain_endorsements_v1';let E=[];
+function load(){try{const s=JSON.parse(localStorage.getItem(KEY));if(Array.isArray(s))E=s}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(E))}catch(e){}}
+const esc=s=>s.replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+function wall(){$('cnt').textContent=E.length;
+ h('wall',E.length?E.map(e=>`<div class="p-4 rounded-2xl bg-obs/85 border border-slate-800"><div class="flex justify-between gap-2 flex-wrap"><div><b class="text-sm">${esc(e.name)}</b><div class="text-[11px] font-mono text-cyan2">${esc(e.region)} • ${esc(e.interest)}</div></div><span class="text-[11px] font-mono text-slate-400">${esc(e.time)}</span></div><p class="font-body text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed">“${esc(e.statement)}”</p></div>`).join(''):'<p class="text-sm text-slate-400 py-8 text-center">Belum ada dukungan. Jadilah anggota pendiri pertama.</p>')}
+function submitEndorse(ev){ev.preventDefault();
+ const name=$('fm-name').value.trim(),statement=$('fm-statement').value.trim();if(!name||!statement)return;
+ E.unshift({name,statement,region:$('fm-region').value,interest:$('fm-interest').value,time:new Date().toLocaleString('id-ID',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})});
+ save();wall();$('fm-name').value='';toast('Terima kasih, '+name+'. Dukungan Anda tercatat.');}
+function copyMinutes(){
+ const d=new Date().toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'});
+ const m=E.length?E.map((x,i)=>`${i+1}. *${x.name}* (${x.region}) — _${x.interest}_`).join('\n'):'(belum ada pendukung tercatat)';
+ copyText(['*BERITA ACARA PENGESAHAN*','*SERAYU AI NETWORK (SAIN)*','Tanggal: '+d,'','Para pihak menyatakan *SETUJU & MENGESAHKAN*:','• Nama: Serayu AI Network (SAIN)','• Identitas visual: Master Logo & Brand Guide SAIN','• Tagline: “Menghubungkan Talenta, Mengalirkan Inovasi.”','',`*Anggota Pendiri (${E.length}):*`,m].join('\n'),'Berita Acara disalin')}
+
+load();render();wall();lucide.createIcons();
+const SP=[['INISIALISASI','SAIN//NET'],['MEMUAT SIMPUL','BANJARNEGARA ✓'],['MEMUAT SIMPUL','PURBALINGGA ✓'],['MEMUAT SIMPUL','BANYUMAS ✓'],['MEMUAT SIMPUL','CILACAP ✓'],['MEMUAT SIMPUL','KEBUMEN ✓'],['JARINGAN','TERHUBUNG 5/5']];
+let spDone=false;
+function endSplash(){if(spDone)return;spDone=true;$('splash').classList.add('out');setTimeout(()=>$('splash').remove(),800)}
+(function(){h('sp-logo',logo('dark'));const log=$('sp-log'),red=matchMedia('(prefers-reduced-motion:reduce)').matches;let i=0;
+ if(red){endSplash();return}
+ const t=setInterval(()=>{if(spDone){clearInterval(t);return}
+  if(i<SP.length){log.insertAdjacentHTML('beforeend',`&gt; ${SP[i][0]} <b>${SP[i][1]}</b><br>`);i++;const p=Math.round(i/SP.length*100);$('sp-bar').style.width=p+'%';$('sp-pct').textContent=p}
+  else{clearInterval(t);setTimeout(endSplash,500)}},340);
+ document.addEventListener('keydown',endSplash,{once:true})})();
+
+const tick=()=>{const c=$('clk');if(c)c.textContent=new Date().toLocaleTimeString('id-ID',{timeZone:'Asia/Jakarta',hour12:false}).replace(/\./g,':')+' WIB'};tick();setInterval(tick,1000);
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');const n=e.target.querySelector('[data-n]');if(n)count(n);io.unobserve(e.target)}),{threshold:.12}):null;
+function count(el){const t=+el.dataset.n;let i=0;const st=()=>{i++;el.textContent=Math.round(t*Math.min(i/30,1));if(i<30)requestAnimationFrame(st)};st()}
+document.querySelectorAll('.gp,section h2').forEach(el=>{if(io){el.classList.add('rv');io.observe(el)}});
+</script>
+</body>
+</html>
