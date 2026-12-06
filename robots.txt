@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sain.pages.dev/sitemap.xml
