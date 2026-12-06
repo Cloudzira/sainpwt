@@ -109,7 +109,7 @@ header,section,footer{position:relative;z-index:1}header{z-index:40}
    <h2 class="fd text-4xl font-bold">S<span class="text-gold">AI</span>N</h2>
    <p class="lbl text-cyan2 mt-1">Serayu AI Network</p>
    <p class="text-sm text-gold italic mt-3">“Menghubungkan Talenta, Mengalirkan Inovasi.”</p>
-   <div id="regions" class="grid grid-cols-5 gap-1.5 mt-6 pt-5 border-t border-slate-800"></div>
+   <div id="regions" class="flex flex-wrap justify-center gap-1.5 mt-6 pt-5 border-t border-slate-800"></div>
   </div></div>
  </div>
  <div id="stats" class="max-w-7xl mx-auto px-4 sm:px-6 grid md:grid-cols-3 gap-5 mt-14"></div>
@@ -222,7 +222,7 @@ header,section,footer{position:relative;z-index:1}header{z-index:40}
 <footer class="py-10 border-t border-slate-800/80 text-center text-xs text-slate-400"><div class="max-w-7xl mx-auto px-4 space-y-1.5">
  <p class="font-bold text-slate-200 tracking-wide whitespace-nowrap">SERAYU AI NETWORK (SAIN)</p>
  <p class="text-slate-400">Jaringan Pegiat &amp; Inovator AI Banyumas Raya</p>
- <p class="font-mono text-[11px] text-slate-500 flex flex-wrap justify-center gap-x-2"><span class="whitespace-nowrap">Banjarnegara</span>•<span class="whitespace-nowrap">Purbalingga</span>•<span class="whitespace-nowrap">Banyumas</span>•<span class="whitespace-nowrap">Cilacap</span>•<span class="whitespace-nowrap">Kebumen</span></p>
+ <p class="font-mono text-slate-500 flex flex-nowrap justify-center gap-x-1.5" style="font-size:clamp(8px,2.5vw,11px)"><span class="whitespace-nowrap">Banjarnegara</span>•<span class="whitespace-nowrap">Purbalingga</span>•<span class="whitespace-nowrap">Banyumas</span>•<span class="whitespace-nowrap">Cilacap</span>•<span class="whitespace-nowrap">Kebumen</span></p>
  <p class="pt-3 text-slate-300 whitespace-nowrap">Crafted with <span class="text-rose-400" aria-label="cinta">♥</span> by <a href="https://kurniapedia.my.id" target="_blank" rel="noopener" class="font-bold text-gold hover:text-cyan2 transition">Kurniapedia</a> 2026</p>
  <p><a href="mailto:admin@kurniapedia.my.id" class="font-mono text-[11px] text-slate-400 hover:text-cyan2 transition whitespace-nowrap">admin@kurniapedia.my.id</a></p>
 </div></footer>
@@ -269,7 +269,7 @@ const KPI=[['100','Anggota terverifikasi'],['5','Simpul aktif'],['3','Sesi terbu
 const h=(id,s)=>$(id).innerHTML=s;
 function render(){
  h('hdr-logo',logo('dark'));h('hero-logo',logo('dark'));
- h('regions',REG.map(r=>`<div class="py-2 rounded-lg bg-obs/80 border border-slate-800 text-[9px] sm:text-[10px] font-semibold text-slate-300">${r}</div>`).join(''));
+ h('regions',REG.map(r=>`<div class="px-2.5 py-1.5 rounded-lg bg-obs/80 border border-slate-800 text-[9px] sm:text-[10px] font-semibold text-slate-300 whitespace-nowrap">${r}</div>`).join(''));
  h('stats',STATS.map(s=>`<div class="gp hv rounded-2xl p-6 flex gap-4"><i data-lucide="${s[0]}" class="w-6 h-6 text-cyan2 shrink-0 mt-1"></i><div><b class="text-lg">${s[1]}</b><p class="text-xs text-slate-300 mt-2 leading-relaxed">${s[2]}</p></div></div>`).join(''));
  h('urgency',URG.map(u=>`<div class="gp rounded-3xl p-7 flex flex-col justify-between" style="border-top:4px solid ${COL[u[1]][0]}"><div><div class="lbl ${COL[u[1]][1]} mb-3 flex items-center gap-2"><i data-lucide="${u[0]}" class="w-4 h-4"></i>${u[2]}</div><h3 class="text-xl font-bold mb-3">${u[3]}</h3><p class="font-body text-sm text-slate-300 leading-relaxed">${u[4]}</p></div><p class="mt-5 pt-4 border-t border-slate-800 text-xs font-mono text-slate-400">${u[5]}</p></div>`).join(''));
  h('pillars',PIL.map((p,i)=>`<div class="gp hv rounded-3xl p-7"><div class="flex justify-between items-center mb-4"><i data-lucide="${p[0]}" class="w-6 h-6 text-gold"></i><span class="lbl text-slate-400">Pilar 0${i+1} // ${p[1]}</span></div><h3 class="text-lg font-bold mb-2">${p[2]}</h3><p class="font-body text-sm text-slate-300 leading-relaxed">${p[3]}</p></div>`).join(''));
